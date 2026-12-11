@@ -4,7 +4,7 @@ RustDesk-server is a self hosted server for the RustDesk remote desktop software
 
 rustdesk.com
 
-<img src="https://camo.githubusercontent.com/4e20b0ebadd28a8c56580af21b40e62dd11cf1ea91a2ed5f6f51c44a29b48df6/68747470733a2f2f676e756c696e75782e63682f626c2d636f6e74656e742f75706c6f6164732f70616765732f66326334636634653563633531383239323063326266356363336262353634322f527573744465736b2e706e67" width="30%" height="auto" alt="RustDesk logo">
+<img src="https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/logo-header.svg" width="30%" height="auto" alt="RustDesk logo">
 
 ## How to use this Makejail
 
